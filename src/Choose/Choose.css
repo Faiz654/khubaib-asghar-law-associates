@@ -1,0 +1,710 @@
+
+.why-section {
+  position: relative;
+  overflow: hidden;
+  padding: 130px 7%;
+  background: #f4f1ea;
+  color: #111b26;
+}
+
+.why-container {
+  max-width: 1450px;
+  margin: auto;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.why-heading {
+  max-width: 850px;
+  margin-bottom: 75px;
+}
+
+.heading-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 24px;
+
+  color: #ad8640;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.heading-label span {
+  width: 35px;
+  height: 1px;
+  background: #ad8640;
+
+  transform-origin: left;
+  transition: width 0.8s ease;
+}
+
+.why-heading.show .heading-label span {
+  width: 55px;
+}
+
+.why-heading h2 {
+  margin: 0;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1.05;
+  font-weight: 500;
+
+  letter-spacing: -2px;
+}
+
+.why-heading h2 em {
+  color: #ad8640;
+  font-style: normal;
+}
+
+.why-heading p {
+  max-width: 650px;
+
+  margin-top: 28px;
+
+  color: #707070;
+
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================
+   MAIN
+========================= */
+
+.why-main {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+
+  gap: 55px;
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.why-visual {
+  position: relative;
+
+  min-height: 650px;
+
+  overflow: hidden;
+
+  background: #111b26;
+
+  transform: translateY(70px);
+  opacity: 0;
+
+  transition:
+    transform 1s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 1s ease;
+}
+
+.why-visual.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.visual-image {
+  position: absolute;
+  inset: 0;
+
+  background-image: url("/assets/lawyer-office.jpg");
+  background-size: cover;
+  background-position: center;
+
+  transform: scale(1.08);
+
+  transition:
+    transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.why-visual:hover .visual-image {
+  transform: scale(1.16);
+}
+
+.visual-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(8, 15, 24, 0.05),
+      rgba(8, 15, 24, 0.88)
+    );
+}
+
+.visual-border {
+  position: absolute;
+
+  inset: 20px;
+
+  border: 1px solid rgba(190, 157, 91, 0.55);
+
+  pointer-events: none;
+
+  transform: scale(0.96);
+  opacity: 0;
+
+  transition:
+    transform 0.8s ease,
+    opacity 0.8s ease;
+}
+
+.why-visual:hover .visual-border {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.experience {
+  position: absolute;
+
+  left: 35px;
+  bottom: 35px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 17px;
+
+  padding: 22px 28px;
+
+  background: rgba(173, 134, 64, 0.96);
+
+  color: white;
+
+  transform: translateY(20px);
+  opacity: 0;
+
+  transition:
+    transform 0.8s ease 0.4s,
+    opacity 0.8s ease 0.4s;
+}
+
+.why-visual.show .experience {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.experience-number {
+  font-family: "Playfair Display", serif;
+
+  font-size: 58px;
+  line-height: 0.8;
+}
+
+.experience-plus {
+  font-size: 25px;
+
+  align-self: flex-start;
+}
+
+.experience div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+
+  padding-left: 15px;
+
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.experience small {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.experience strong {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   FLOATING BADGE
+========================= */
+
+.floating-badge {
+  position: absolute;
+
+  top: 35px;
+  right: 35px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  color: white;
+
+  opacity: 0;
+
+  transform: translateX(20px);
+
+  transition:
+    opacity 0.8s ease 0.5s,
+    transform 0.8s ease 0.5s;
+}
+
+.why-visual.show .floating-badge {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.floating-badge span {
+  color: #d4b16c;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 20px;
+
+  letter-spacing: 3px;
+}
+
+.floating-badge small {
+  font-size: 8px;
+
+  letter-spacing: 4px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.why-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+}
+
+.why-card {
+  position: relative;
+
+  min-height: 295px;
+
+  padding: 32px;
+
+  background: #fff;
+
+  border: 1px solid #e6e0d5;
+
+  overflow: hidden;
+
+  transform: translateY(70px);
+  opacity: 0;
+
+  transition:
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.8s ease,
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+}
+
+.why-card.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.delay-1 {
+  transition-delay: 0.1s;
+}
+
+.delay-2 {
+  transition-delay: 0.2s;
+}
+
+.delay-3 {
+  transition-delay: 0.3s;
+}
+
+.delay-4 {
+  transition-delay: 0.4s;
+}
+
+/* Mouse spotlight */
+
+.card-glow {
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  left: var(--mouse-x);
+  top: var(--mouse-y);
+
+  transform: translate(-50%, -50%);
+
+  background: radial-gradient(
+    circle,
+    rgba(173, 134, 64, 0.13),
+    transparent 65%
+  );
+
+  opacity: 0;
+
+  transition: opacity 0.4s ease;
+
+  pointer-events: none;
+}
+
+.why-card:hover .card-glow {
+  opacity: 1;
+}
+
+.why-card:hover {
+  transform: translateY(-12px);
+
+  border-color: rgba(173, 134, 64, 0.5);
+
+  box-shadow:
+    0 25px 55px rgba(15, 25, 35, 0.12);
+}
+
+/* =========================
+   CARD HEADER
+========================= */
+
+.card-header {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 38px;
+}
+
+.card-number {
+  color: #c9c2b5;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  transition: color 0.4s ease;
+}
+
+.why-card:hover .card-number {
+  color: #ad8640;
+}
+
+.card-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #111b26;
+
+  color: #c09a52;
+
+  font-size: 20px;
+
+  transition:
+    transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.4s ease,
+    color 0.4s ease;
+}
+
+.why-card:hover .card-icon {
+  transform:
+    rotate(-8deg)
+    scale(1.12);
+
+  background: #ad8640;
+
+  color: white;
+}
+
+/* =========================
+   CARD TEXT
+========================= */
+
+.why-card h3 {
+  position: relative;
+
+  margin: 0 0 13px;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 23px;
+  font-weight: 600;
+
+  color: #111b26;
+}
+
+.why-card p {
+  position: relative;
+
+  margin: 0;
+
+  color: #777;
+
+  font-size: 13px;
+
+  line-height: 1.8;
+}
+
+/* =========================
+   CARD BOTTOM
+========================= */
+
+.card-bottom {
+  position: absolute;
+
+  left: 32px;
+  right: 32px;
+  bottom: 25px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gold-line {
+  width: 28px;
+  height: 2px;
+
+  background: #ad8640;
+
+  transition: width 0.5s ease;
+}
+
+.why-card:hover .gold-line {
+  width: 65px;
+}
+
+.arrow {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 28px;
+  height: 28px;
+
+  border: 1px solid #ddd;
+
+  color: #ad8640;
+
+  font-size: 11px;
+
+  transform: translateX(-10px);
+
+  opacity: 0;
+
+  transition:
+    transform 0.5s ease,
+    opacity 0.5s ease,
+    background 0.4s ease;
+}
+
+.why-card:hover .arrow {
+  transform: translateX(0);
+
+  opacity: 1;
+
+  background: #111b26;
+}
+
+/* =========================
+   BOTTOM CTA
+========================= */
+
+.why-bottom {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  margin-top: 70px;
+
+  padding: 35px 40px;
+
+  background: #111b26;
+
+  color: white;
+}
+
+.why-bottom span {
+  color: #b99755;
+
+  font-size: 9px;
+
+  letter-spacing: 3px;
+
+  font-weight: 700;
+}
+
+.why-bottom h3 {
+  margin: 9px 0 0;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 25px;
+
+  font-weight: 500;
+}
+
+.why-bottom button {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 16px 23px;
+
+  border: 1px solid #b99755;
+
+  background: transparent;
+
+  color: white;
+
+  font-size: 11px;
+
+  letter-spacing: 1px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.4s ease,
+    color 0.4s ease,
+    transform 0.4s ease;
+}
+
+.why-bottom button:hover {
+  background: #b99755;
+
+  color: #111b26;
+
+  transform: translateX(5px);
+}
+
+.why-bottom button svg {
+  transition: transform 0.4s ease;
+}
+
+.why-bottom button:hover svg {
+  transform: translateX(6px);
+}
+
+/* =========================
+   REVEAL
+========================= */
+
+.reveal {
+  transform: translateY(60px);
+  opacity: 0;
+
+  transition:
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.9s ease;
+}
+
+.reveal.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1050px) {
+  .why-main {
+    grid-template-columns: 1fr;
+  }
+
+  .why-visual {
+    min-height: 500px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+  .why-section {
+    padding: 85px 5%;
+  }
+
+  .why-heading {
+    margin-bottom: 50px;
+  }
+
+  .why-heading h2 {
+    font-size: 42px;
+    letter-spacing: -1px;
+  }
+
+  .why-heading p {
+    font-size: 14px;
+  }
+
+  .why-visual {
+    min-height: 430px;
+  }
+
+  .experience {
+    left: 20px;
+    bottom: 20px;
+
+    padding: 17px 20px;
+  }
+
+  .experience-number {
+    font-size: 43px;
+  }
+
+  .floating-badge {
+    top: 25px;
+    right: 25px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-card {
+    min-height: 270px;
+  }
+
+  .why-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 30px;
+  }
+
+  .why-bottom h3 {
+    font-size: 22px;
+  }
+
+  .why-bottom button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+

@@ -1,0 +1,684 @@
+.consultation-section {
+  width: 100%;
+  padding: 120px 7%;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.consultation-container {
+  max-width: 1250px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 90px;
+
+  align-items: center;
+}
+
+/* =================================
+   LEFT CONTENT
+================================= */
+
+.consultation-intro {
+  animation: introReveal 0.9s ease forwards;
+}
+
+.consultation-tag {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #b89652;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 2.5px;
+
+  margin-bottom: 25px;
+}
+
+.consultation-tag span {
+  width: 38px;
+  height: 1px;
+
+  background: #b89652;
+}
+
+.consultation-intro h2 {
+  margin: 0;
+
+  color: #151a23;
+
+  font-size: clamp(45px, 5vw, 68px);
+
+  line-height: 1.02;
+
+  letter-spacing: -2.5px;
+
+  font-weight: 600;
+}
+
+.consultation-intro h2 em {
+  color: #b89652;
+
+  font-family: Georgia, serif;
+
+  font-weight: 400;
+}
+
+.consultation-intro > p {
+  max-width: 500px;
+
+  margin: 30px 0 45px;
+
+  color: #737982;
+
+  font-size: 15px;
+
+  line-height: 1.9;
+}
+
+/* =================================
+   CONSULTATION POINTS
+================================= */
+
+.consultation-points {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.consultation-point {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+
+  transition: 0.4s ease;
+}
+
+.consultation-point:hover {
+  transform: translateX(8px);
+}
+
+.point-icon {
+  width: 48px;
+  height: 48px;
+
+  flex-shrink: 0;
+
+  border: 1px solid #e8dfcf;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #b89652;
+
+  font-size: 19px;
+
+  transition: 0.4s ease;
+}
+
+.consultation-point:hover .point-icon {
+  background: #151a23;
+
+  border-color: #151a23;
+
+  color: #ffffff;
+
+  transform: rotate(-5deg);
+}
+
+.consultation-point h4 {
+  margin: 0 0 4px;
+
+  color: #202631;
+
+  font-size: 14px;
+}
+
+.consultation-point p {
+  margin: 0;
+
+  color: #999ea6;
+
+  font-size: 11px;
+}
+
+/* =================================
+   BOOKING PANEL
+================================= */
+
+.booking-panel {
+  position: relative;
+
+  background: #ffffff;
+
+  border: 1px solid #e8e5df;
+
+  padding: 38px;
+
+  box-shadow: 0 30px 80px rgba(17, 24, 39, 0.08);
+
+  animation: panelReveal 1s ease forwards;
+}
+
+.booking-panel::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 3px;
+
+  background: #b89652;
+}
+
+/* =================================
+   PANEL HEADER
+================================= */
+
+.booking-panel-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.booking-panel-header span {
+  color: #aaa;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  font-weight: 700;
+}
+
+.booking-panel-header h3 {
+  margin: 7px 0 0;
+
+  color: #151a23;
+
+  font-size: 24px;
+
+  font-weight: 600;
+}
+
+.booking-calendar-icon {
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f7f3eb;
+
+  color: #b89652;
+
+  font-size: 20px;
+
+  transition: 0.4s ease;
+}
+
+.booking-panel:hover .booking-calendar-icon {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(185, 150, 82, 0.15);
+}
+
+/* =================================
+   MONTH
+================================= */
+
+.month-header {
+  margin-top: 35px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.month-header h4 {
+  margin: 0;
+
+  color: #202631;
+
+  font-size: 16px;
+}
+
+.month-arrow {
+  width: 34px;
+  height: 34px;
+
+  border: 1px solid #ece9e3;
+
+  background: #ffffff;
+
+  color: #777;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.month-arrow:hover {
+  background: #151a23;
+
+  color: #ffffff;
+
+  border-color: #151a23;
+}
+
+/* =================================
+   DATE GRID
+================================= */
+
+.date-grid {
+  display: grid;
+
+  grid-template-columns: repeat(7, 1fr);
+
+  gap: 8px;
+
+  margin-top: 20px;
+}
+
+.date-item {
+  padding: 12px 4px;
+
+  border: 1px solid #eee;
+
+  background: #ffffff;
+
+  cursor: pointer;
+
+  transition: 0.35s ease;
+}
+
+.date-item span {
+  display: block;
+
+  color: #a4a7ac;
+
+  font-size: 8px;
+
+  letter-spacing: 1px;
+
+  margin-bottom: 6px;
+}
+
+.date-item strong {
+  color: #242a34;
+
+  font-size: 16px;
+}
+
+.date-item:hover {
+  border-color: #b89652;
+
+  transform: translateY(-4px);
+}
+
+.date-item.date-active {
+  background: #151a23;
+
+  border-color: #151a23;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 25px rgba(21, 26, 35, 0.15);
+}
+
+.date-item.date-active span {
+  color: #b89652;
+}
+
+.date-item.date-active strong {
+  color: #ffffff;
+}
+
+/* =================================
+   DIVIDER
+================================= */
+
+.booking-line {
+  width: 100%;
+  height: 1px;
+
+  background: #eeeeee;
+
+  margin: 30px 0;
+}
+
+/* =================================
+   TIME HEADER
+================================= */
+
+.time-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.time-header span {
+  color: #aaa;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  font-weight: 700;
+}
+
+.time-header h4 {
+  margin: 6px 0 0;
+
+  color: #202631;
+
+  font-size: 16px;
+}
+
+.time-header > svg {
+  color: #b89652;
+
+  font-size: 20px;
+}
+
+/* =================================
+   TIME SLOTS
+================================= */
+
+.time-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 9px;
+
+  margin-top: 18px;
+}
+
+.time-item {
+  padding: 13px 8px;
+
+  border: 1px solid #e9e6df;
+
+  background: #ffffff;
+
+  color: #5f6670;
+
+  font-size: 12px;
+
+  cursor: pointer;
+
+  transition: 0.35s ease;
+}
+
+.time-item:hover {
+  border-color: #b89652;
+
+  color: #b89652;
+
+  transform: translateY(-3px);
+}
+
+.time-item.time-active {
+  background: #b89652;
+
+  border-color: #b89652;
+
+  color: #ffffff;
+
+  box-shadow: 0 8px 20px rgba(184, 150, 82, 0.25);
+}
+
+/* =================================
+   SELECTED APPOINTMENT
+================================= */
+
+.selected-appointment {
+  margin-top: 25px;
+
+  padding: 17px 18px;
+
+  background: #faf9f6;
+
+  border-left: 2px solid #b89652;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.selected-appointment span {
+  display: block;
+
+  color: #aaa;
+
+  font-size: 8px;
+
+  letter-spacing: 1.5px;
+
+  margin-bottom: 6px;
+}
+
+.selected-appointment strong {
+  display: block;
+
+  color: #202631;
+
+  font-size: 13px;
+
+  margin-bottom: 3px;
+}
+
+.selected-appointment small {
+  color: #8b9097;
+
+  font-size: 10px;
+}
+
+.selected-appointment > svg {
+  color: #b89652;
+
+  font-size: 19px;
+}
+
+/* =================================
+   CONFIRM BUTTON
+================================= */
+
+.confirm-button {
+  position: relative;
+
+  width: 100%;
+
+  margin-top: 18px;
+
+  padding: 17px;
+
+  border: none;
+
+  background: #151a23;
+
+  color: #ffffff;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 15px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  transition: 0.4s ease;
+}
+
+.confirm-button::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -100%;
+
+  width: 100%;
+  height: 100%;
+
+  background: #b89652;
+
+  transition: 0.45s ease;
+}
+
+.confirm-button:hover::before {
+  left: 0;
+}
+
+.confirm-button span,
+.confirm-button svg {
+  position: relative;
+
+  z-index: 2;
+}
+
+.confirm-button svg {
+  transition: 0.3s ease;
+}
+
+.confirm-button:hover svg {
+  transform: translateX(6px);
+}
+
+/* =================================
+   PRIVACY
+================================= */
+
+.privacy-text {
+  margin: 13px 0 0;
+
+  text-align: center;
+
+  color: #aaa;
+
+  font-size: 9px;
+}
+
+/* =================================
+   ANIMATIONS
+================================= */
+
+@keyframes introReveal {
+  from {
+    opacity: 0;
+
+    transform: translateX(-45px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateX(0);
+  }
+}
+
+@keyframes panelReveal {
+  from {
+    opacity: 0;
+
+    transform: translateX(45px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateX(0);
+  }
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1000px) {
+  .consultation-container {
+    grid-template-columns: 1fr;
+
+    gap: 60px;
+  }
+
+  .consultation-intro {
+    max-width: 700px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+  .consultation-section {
+    padding: 80px 5%;
+  }
+
+  .consultation-intro h2 {
+    font-size: 43px;
+
+    letter-spacing: -1.5px;
+  }
+
+  .booking-panel {
+    padding: 25px 18px;
+  }
+
+  .booking-panel-header h3 {
+    font-size: 20px;
+  }
+
+  .date-grid {
+    gap: 5px;
+  }
+
+  .date-item {
+    padding: 10px 2px;
+  }
+
+  .date-item strong {
+    font-size: 13px;
+  }
+
+  .time-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .selected-appointment {
+    padding: 14px;
+  }
+}

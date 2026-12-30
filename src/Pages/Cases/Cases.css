@@ -1,0 +1,532 @@
+.cases-section {
+  position: relative;
+  width: 100%;
+  padding: 105px 0 95px;
+  background: #0b111c;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* ================= BACKGROUND ================= */
+
+.cases-background {
+  position: absolute;
+  inset: 0;
+
+  background-image: url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=2000&q=85");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  transform: scale(1.04);
+
+  transition: transform 1.5s ease;
+}
+
+.cases-section.is-visible .cases-background {
+  transform: scale(1);
+}
+
+.cases-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 12, 21, 0.96) 0%,
+      rgba(7, 12, 21, 0.88) 45%,
+      rgba(7, 12, 21, 0.78) 100%
+    );
+
+  z-index: 1;
+}
+
+/* ================= CONTAINER ================= */
+
+.cases-container {
+  position: relative;
+  z-index: 2;
+
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ================= HEADING ================= */
+
+.cases-heading {
+  max-width: 720px;
+  margin-bottom: 55px;
+
+  opacity: 0;
+  transform: translateY(45px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.cases-section.is-visible .cases-heading {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cases-eyebrow {
+  display: block;
+
+  color: #c9a227;
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 16px;
+}
+
+.cases-heading-line {
+  width: 55px;
+  height: 1px;
+
+  background: #d4af37;
+
+  margin-bottom: 22px;
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition: transform 0.7s ease 0.25s;
+}
+
+.cases-section.is-visible .cases-heading-line {
+  transform: scaleX(1);
+}
+
+.cases-heading h2 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(40px, 4.3vw, 58px);
+  font-weight: 500;
+
+  line-height: 1.08;
+}
+
+.cases-heading h2 span {
+  display: block;
+
+  color: #d4af37;
+
+  font-style: italic;
+}
+
+.cases-heading p {
+  max-width: 610px;
+
+  margin: 22px 0 0;
+
+  color: #b1b7c0;
+
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+
+  line-height: 1.85;
+}
+
+/* ================= CARDS ================= */
+
+.cases-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+/* ================= CARD ================= */
+
+.case-card {
+  position: relative;
+
+  min-height: 345px;
+
+  padding: 25px 23px 22px;
+
+  background: rgba(11, 17, 28, 0.91);
+
+  border: 1px solid rgba(212, 175, 55, 0.18);
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  opacity: 0;
+  transform: translateY(55px);
+
+  transition:
+    opacity 0.75s ease var(--delay),
+    transform 0.75s ease var(--delay),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+}
+
+.cases-section.is-visible .case-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.case-card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(212, 175, 55, 0.58);
+
+  background: rgba(11, 17, 28, 0.95);
+
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.4);
+}
+
+/* ================= CARD TOP ================= */
+
+.case-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 38px;
+}
+
+.case-number {
+  color: rgba(255, 255, 255, 0.38);
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+
+  letter-spacing: 1px;
+}
+
+.case-icon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #d4af37;
+
+  border: 1px solid rgba(212, 175, 55, 0.4);
+
+  font-size: 18px;
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.case-card:hover .case-icon {
+  background: #c9a227;
+  color: #0b111c;
+
+  transform: scale(1.08) rotate(-5deg);
+}
+
+/* ================= CONTENT ================= */
+
+.case-card-content {
+  flex: 1;
+}
+
+.case-category {
+  display: block;
+
+  color: #c9a227;
+
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 11px;
+}
+
+.case-card-content h3 {
+  margin: 0 0 12px;
+
+  color: #ffffff;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 500;
+
+  line-height: 1.2;
+
+  transition: color 0.3s ease;
+}
+
+.case-card:hover .case-card-content h3 {
+  color: #d4af37;
+}
+
+.case-card-content p {
+  margin: 0;
+
+  color: #929ba8;
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+
+  line-height: 1.75;
+}
+
+/* ================= RESULT ================= */
+
+.case-result {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  margin-top: 25px;
+  padding-top: 17px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.case-result div {
+  display: flex;
+  flex-direction: column;
+}
+
+.case-result span {
+  color: #737c89;
+
+  font-family: Arial, sans-serif;
+  font-size: 7px;
+  font-weight: 700;
+
+  letter-spacing: 1.8px;
+
+  margin-bottom: 5px;
+}
+
+.case-result strong {
+  color: #d4af37;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  font-weight: 500;
+
+  transition: transform 0.3s ease;
+  transform-origin: left;
+}
+
+.case-card:hover .case-result strong {
+  transform: scale(1.06);
+}
+
+.case-arrow {
+  color: #c9a227;
+
+  font-size: 18px;
+
+  transition:
+    transform 0.35s ease,
+    color 0.35s ease;
+}
+
+.case-card:hover .case-arrow {
+  color: #e0bd43;
+
+  transform: translate(4px, -4px);
+}
+
+/* ================= GOLD LINE ================= */
+
+.case-hover-line {
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 2px;
+
+  background: #d4af37;
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition: transform 0.45s ease;
+}
+
+.case-card:hover .case-hover-line {
+  transform: scaleX(1);
+}
+
+/* ================= BOTTOM ================= */
+
+.cases-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 30px;
+  padding-top: 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  opacity: 0;
+  transform: translateY(20px);
+
+  transition:
+    opacity 0.7s ease 0.7s,
+    transform 0.7s ease 0.7s;
+}
+
+.cases-section.is-visible .cases-bottom {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cases-bottom > span {
+  color: #707987;
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+}
+
+.cases-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #d4af37;
+
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+
+  transition: color 0.3s ease;
+}
+
+.cases-bottom a svg {
+  transition: transform 0.3s ease;
+}
+
+.cases-bottom a:hover {
+  color: #e0bd43;
+}
+
+.cases-bottom a:hover svg {
+  transform: translate(4px, -4px);
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1100px) {
+  .cases-section {
+    padding: 90px 0;
+  }
+
+  .cases-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-card {
+    min-height: 335px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+  .cases-section {
+    padding: 75px 0;
+  }
+
+  .cases-container {
+    width: 92%;
+  }
+
+  .cases-heading {
+    margin-bottom: 40px;
+  }
+
+  .cases-heading h2 {
+    font-size: 38px;
+  }
+
+  .cases-heading p {
+    font-size: 12px;
+  }
+
+  .cases-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .case-card {
+    min-height: 325px;
+    padding: 24px 22px 21px;
+  }
+
+  .case-card-top {
+    margin-bottom: 35px;
+  }
+
+  .cases-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px) {
+  .cases-section {
+    padding: 65px 0;
+  }
+
+  .cases-heading h2 {
+    font-size: 33px;
+  }
+
+  .cases-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+  }
+
+  .case-card {
+    min-height: 315px;
+  }
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .cases-heading,
+  .case-card,
+  .cases-bottom {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .cases-heading-line,
+  .case-hover-line {
+    transform: scaleX(1);
+    transition: none;
+  }
+}

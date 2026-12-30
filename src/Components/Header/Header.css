@@ -1,0 +1,501 @@
+/* ================================
+   KHUBAIB ASGHAR LAW ASSOCIATES
+   PREMIUM HEADER
+================================ */
+
+.lexora-header {
+  width: 100%;
+  height: 88px;
+
+  background: #0b111c;
+
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+
+  position: relative;
+  z-index: 1000;
+}
+
+
+/* ================================
+   HEADER CONTAINER
+================================ */
+
+.header-container {
+  width: 90%;
+  max-width: 1400px;
+  height: 100%;
+
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* ================================
+   LOGO
+================================ */
+
+.lexora-logo {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  text-decoration: none;
+  color: #ffffff;
+
+  flex-shrink: 0;
+}
+
+
+/* ================================
+   LOGO MARK
+================================ */
+
+.logo-mark {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #c9a227;
+
+  color: #d4af37;
+
+  font-size: 23px;
+
+  transition: all 0.35s ease;
+}
+
+.lexora-logo:hover .logo-mark {
+  background: #c9a227;
+
+  color: #0b111c;
+
+  transform: rotate(5deg);
+}
+
+
+/* ================================
+   LOGO TEXT
+================================ */
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1;
+}
+
+.logo-text h2 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 20px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  white-space: nowrap;
+}
+
+.logo-text span {
+  margin-top: 5px;
+
+  color: #c9a227;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 8px;
+
+  font-weight: 600;
+
+  letter-spacing: 3px;
+
+  white-space: nowrap;
+}
+
+
+/* ================================
+   NAVIGATION
+================================ */
+
+.lexora-nav {
+  display: flex;
+  align-items: center;
+
+  gap: 30px;
+}
+
+.lexora-nav a {
+  position: relative;
+
+  color: #e5e5e5;
+
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 13px;
+
+  font-weight: 500;
+
+  transition: color 0.3s ease;
+}
+
+.lexora-nav a:hover {
+  color: #d4af37;
+}
+
+
+/* ================================
+   NAVIGATION UNDERLINE
+================================ */
+
+.lexora-nav a:not(.mobile-appointment-btn)::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -8px;
+
+  width: 0;
+  height: 1px;
+
+  background: #d4af37;
+
+  transition: width 0.3s ease;
+}
+
+.lexora-nav a:not(.mobile-appointment-btn):hover::after {
+  width: 100%;
+}
+
+
+/* ================================
+   DESKTOP APPOINTMENT BUTTON
+================================ */
+
+.appointment-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  padding: 13px 20px;
+
+  background: #c9a227;
+
+  color: #0b111c;
+
+  text-decoration: none;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  transition: all 0.3s ease;
+}
+
+.appointment-btn svg {
+  font-size: 16px;
+
+  transition: transform 0.3s ease;
+}
+
+.appointment-btn:hover {
+  background: #e0bd43;
+
+  color: #0b111c;
+
+  transform: translateY(-2px);
+}
+
+.appointment-btn:hover svg {
+  transform: rotate(-8deg);
+}
+
+
+/* ================================
+   MOBILE MENU BUTTON
+================================ */
+
+.menu-toggle {
+  display: none;
+
+  background: transparent;
+
+  border: none;
+
+  color: #d4af37;
+
+  font-size: 28px;
+
+  cursor: pointer;
+
+  padding: 5px;
+
+  transition: all 0.3s ease;
+}
+
+.menu-toggle:hover {
+  color: #ffffff;
+
+  transform: scale(1.05);
+}
+
+
+/* ================================
+   MOBILE APPOINTMENT
+================================ */
+
+.mobile-appointment-btn {
+  display: none;
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1200px) {
+
+  .header-container {
+    width: 92%;
+  }
+
+  .lexora-nav {
+    gap: 20px;
+  }
+
+  .lexora-nav a {
+    font-size: 12px;
+  }
+
+  .appointment-btn {
+    padding: 12px 15px;
+  }
+
+  .logo-text h2 {
+    font-size: 18px;
+  }
+
+  .logo-text span {
+    font-size: 7px;
+  }
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 850px) {
+
+  .lexora-header {
+    height: 76px;
+  }
+
+  .header-container {
+    width: 92%;
+  }
+
+
+  /* Hide desktop appointment */
+
+  .appointment-btn {
+    display: none;
+  }
+
+
+  /* Show menu button */
+
+  .menu-toggle {
+    display: block;
+
+    z-index: 1100;
+  }
+
+
+  /* Mobile Navigation */
+
+  .lexora-nav {
+    position: absolute;
+
+    top: 76px;
+    left: 0;
+
+    width: 100%;
+
+    background: #0b111c;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 0;
+
+    padding: 20px 8%;
+
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+
+    transform: translateY(-20px);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: all 0.3s ease;
+  }
+
+
+  /* Open Mobile Menu */
+
+  .lexora-nav.nav-open {
+    transform: translateY(0);
+
+    opacity: 1;
+
+    visibility: visible;
+  }
+
+
+  /* Mobile Navigation Links */
+
+  .lexora-nav a {
+    width: 100%;
+
+    padding: 14px 0;
+
+    font-size: 14px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+
+  /* Remove desktop underline */
+
+  .lexora-nav a::after {
+    display: none;
+  }
+
+
+  /* ================================
+     MOBILE APPOINTMENT
+  ================================= */
+
+  .mobile-appointment-btn {
+    display: flex !important;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 15px;
+
+    padding: 14px !important;
+
+    background: #c9a227;
+
+    color: #0b111c !important;
+
+    text-align: center;
+
+    border: none !important;
+
+    transition: all 0.3s ease;
+  }
+
+  .mobile-appointment-btn:hover {
+    background: #e0bd43;
+
+    color: #0b111c !important;
+
+    transform: translateY(-2px);
+  }
+
+  .mobile-appointment-btn svg {
+    font-size: 16px;
+  }
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 480px) {
+
+  .header-container {
+    width: 90%;
+  }
+
+  .logo-mark {
+    width: 37px;
+    height: 37px;
+
+    font-size: 20px;
+  }
+
+  .logo-text h2 {
+    font-size: 16px;
+
+    letter-spacing: 1.2px;
+  }
+
+  .logo-text span {
+    margin-top: 4px;
+
+    font-size: 6px;
+
+    letter-spacing: 2px;
+  }
+
+  .menu-toggle {
+    font-size: 26px;
+  }
+}
+
+
+/* ================================
+   VERY SMALL MOBILE
+================================ */
+
+@media (max-width: 360px) {
+
+  .logo-mark {
+    width: 34px;
+    height: 34px;
+
+    font-size: 18px;
+  }
+
+  .logo-text h2 {
+    font-size: 14px;
+
+    letter-spacing: 1px;
+  }
+
+  .logo-text span {
+    font-size: 5.5px;
+
+    letter-spacing: 1.5px;
+  }
+}

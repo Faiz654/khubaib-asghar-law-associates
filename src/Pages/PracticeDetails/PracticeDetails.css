@@ -1,0 +1,587 @@
+.practice-details {
+  background: #f8f7f3;
+  min-height: 100vh;
+  color: #111827;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.practice-details-hero {
+  position: relative;
+  padding: 120px 0 100px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(5, 10, 18, 0.98),
+      rgba(11, 17, 28, 0.96)
+    );
+  overflow: hidden;
+}
+
+.practice-details-hero::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  top: -280px;
+  right: -180px;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.1);
+  filter: blur(5px);
+}
+
+.practice-details-hero::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  bottom: -230px;
+  left: -150px;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.07);
+  filter: blur(8px);
+}
+
+.practice-details-container {
+  width: min(1180px, 90%);
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================
+   BACK LINK
+========================= */
+
+.practice-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 50px;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.practice-back-link svg {
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+
+.practice-back-link:hover {
+  color: #d4af37;
+}
+
+.practice-back-link:hover svg {
+  transform: translateX(-5px);
+}
+
+/* =========================
+   EYEBROW
+========================= */
+
+.practice-details-eyebrow {
+  display: inline-block;
+  position: relative;
+  padding-left: 48px;
+  margin-bottom: 25px;
+  color: #d4af37;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.practice-details-eyebrow::before {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 1px;
+  left: 0;
+  top: 50%;
+  background: #d4af37;
+}
+
+/* =========================
+   HERO TITLE
+========================= */
+
+.practice-details-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(52px, 7vw, 90px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.practice-details-subtitle {
+  max-width: 700px;
+  margin: 28px 0 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.practice-details-content {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 100px;
+  padding: 110px 0;
+}
+
+/* =========================
+   MAIN TEXT
+========================= */
+
+.practice-details-main {
+  padding-right: 20px;
+}
+
+.practice-details-label {
+  display: block;
+  margin-bottom: 22px;
+  color: #b08d1e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.practice-details-main h2 {
+  margin: 0 0 30px;
+  color: #101827;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.practice-details-main p {
+  margin: 0 0 22px;
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =========================
+   SERVICES
+========================= */
+
+.practice-services h3 {
+  margin: 0 0 35px;
+  color: #101827;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+  font-weight: 500;
+}
+
+.practice-services-list {
+  border-top: 1px solid rgba(16, 24, 39, 0.12);
+}
+
+.practice-service-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 72px;
+  padding: 0 8px;
+  border-bottom: 1px solid rgba(16, 24, 39, 0.12);
+  transition: all 0.35s ease;
+}
+
+.practice-service-item span {
+  min-width: 28px;
+  color: #b08d1e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.practice-service-item strong {
+  color: #273142;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.practice-service-item:hover {
+  padding-left: 18px;
+  background: #0b111c;
+}
+
+.practice-service-item:hover strong {
+  color: #ffffff;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.practice-details-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+  padding: 55px 60px;
+  margin-bottom: 100px;
+  background: #0b111c;
+  overflow: hidden;
+}
+
+.practice-details-cta::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  right: -200px;
+  top: -250px;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.1);
+}
+
+.practice-details-cta > div {
+  position: relative;
+  z-index: 2;
+}
+
+.practice-details-cta span {
+  display: block;
+  margin-bottom: 14px;
+  color: #d4af37;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.practice-details-cta h2 {
+  margin: 0;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* =========================
+   CTA BUTTON
+========================= */
+
+.practice-details-cta-button {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 210px;
+  padding: 17px 25px;
+  color: #101827;
+  background: #d4af37;
+  border: 1px solid #d4af37;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.35s ease;
+}
+
+.practice-details-cta-button:hover {
+  color: #ffffff;
+  background: transparent;
+}
+
+.practice-details-cta-button svg {
+  font-size: 17px;
+}
+
+/* =========================
+   NOT FOUND
+========================= */
+
+.practice-details-not-found {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 60px 20px;
+  background: #f8f7f3;
+  text-align: center;
+}
+
+.practice-details-not-found h1 {
+  margin: 0;
+  color: #101827;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 48px;
+  font-weight: 500;
+}
+
+.practice-details-not-found a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  color: #ffffff;
+  background: #0b111c;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.practice-details-not-found a:hover {
+  color: #101827;
+  background: #d4af37;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+.practice-details-hero .practice-back-link {
+  animation: practiceFadeDown 0.7s ease both;
+}
+
+.practice-details-eyebrow {
+  animation: practiceFadeUp 0.8s ease 0.1s both;
+}
+
+.practice-details-hero h1 {
+  animation: practiceFadeUp 0.8s ease 0.2s both;
+}
+
+.practice-details-subtitle {
+  animation: practiceFadeUp 0.8s ease 0.3s both;
+}
+
+.practice-details-main {
+  animation: practiceFadeUp 0.8s ease 0.2s both;
+}
+
+.practice-services {
+  animation: practiceFadeUp 0.8s ease 0.35s both;
+}
+
+.practice-details-cta {
+  animation: practiceFadeUp 0.8s ease 0.45s both;
+}
+
+@keyframes practiceFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes practiceFadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+  .practice-details-hero {
+    padding: 100px 0 85px;
+  }
+
+  .practice-details-content {
+    grid-template-columns: 1fr;
+    gap: 70px;
+    padding: 90px 0;
+  }
+
+  .practice-details-main {
+    padding-right: 0;
+  }
+
+  .practice-details-cta {
+    margin-bottom: 80px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+  .practice-details-hero {
+    padding: 85px 0 70px;
+  }
+
+  .practice-details-container {
+    width: 90%;
+  }
+
+  .practice-back-link {
+    margin-bottom: 40px;
+  }
+
+  .practice-details-eyebrow {
+    padding-left: 38px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .practice-details-eyebrow::before {
+    width: 25px;
+  }
+
+  .practice-details-hero h1 {
+    font-size: 50px;
+    letter-spacing: -1px;
+  }
+
+  .practice-details-subtitle {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .practice-details-content {
+    padding: 75px 0;
+    gap: 60px;
+  }
+
+  .practice-details-main h2 {
+    font-size: 38px;
+  }
+
+  .practice-details-main p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .practice-services h3 {
+    font-size: 30px;
+  }
+
+  .practice-service-item {
+    min-height: 68px;
+    gap: 15px;
+  }
+
+  .practice-service-item strong {
+    font-size: 14px;
+  }
+
+  .practice-details-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 45px 30px;
+    margin-bottom: 70px;
+  }
+
+  .practice-details-cta h2 {
+    font-size: 34px;
+  }
+
+  .practice-details-cta-button {
+    width: 100%;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 450px) {
+  .practice-details-hero {
+    padding: 75px 0 65px;
+  }
+
+  .practice-details-hero h1 {
+    font-size: 42px;
+  }
+
+  .practice-details-subtitle {
+    font-size: 15px;
+  }
+
+  .practice-details-content {
+    padding: 60px 0;
+  }
+
+  .practice-details-main h2 {
+    font-size: 32px;
+  }
+
+  .practice-details-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .practice-services h3 {
+    font-size: 28px;
+  }
+
+  .practice-service-item {
+    gap: 12px;
+    padding: 0 4px;
+  }
+
+  .practice-service-item span {
+    min-width: 24px;
+  }
+
+  .practice-service-item strong {
+    font-size: 13px;
+  }
+
+  .practice-details-cta {
+    padding: 40px 24px;
+  }
+
+  .practice-details-cta span {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .practice-details-cta h2 {
+    font-size: 29px;
+  }
+}
+
+/* =========================
+   VERY SMALL DEVICES
+========================= */
+
+@media (max-width: 350px) {
+  .practice-details-hero h1 {
+    font-size: 36px;
+  }
+
+  .practice-details-main h2 {
+    font-size: 29px;
+  }
+
+  .practice-details-cta {
+    padding: 35px 20px;
+  }
+}
